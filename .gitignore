@@ -1,0 +1,7 @@
+build/
+DerivedData/
+xcuserdata/
+.DS_Store
+
+# Music module not redistributed here — see README
+AmigaBoing/ELYSIUM.MOD
